@@ -229,7 +229,7 @@ function App() {
       <AppBar position="static" elevation={0}>
         <Toolbar>
           <Typography variant="h6" component="h1" sx={{ flexGrow: 1 }}>
-            UI talent
+            UI Talent
           </Typography>
           <Chip label="Material UI" color="secondary" size="small" />
         </Toolbar>
@@ -256,8 +256,10 @@ function App() {
                 <Chip size="small" color="warning" label="Task 1" />
               </Stack>
               <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
-                {leafCount} leaf teams. Parent checks, indeterminate state, and
-                table filtering are not implemented yet.
+                {leafCount} leaf teams. A parent check selects every descendant
+                and is indeterminate when only some leaves are selected. The
+                table lists people from selected leaf teams, or the empty state
+                when nothing is selected.
               </Typography>
               {teams.map((team) => (
                 <TeamBranch
@@ -307,8 +309,10 @@ function App() {
                 color="text.secondary"
                 sx={{ mb: 1.5 }}
               >
-                This grid is read-only. Add keyboard focus, inline editing, and
-                validation for Name, Role, and Hours.
+                Click Hours to edit. Enter or blur commits, Escape cancels.
+                Hours must be a whole number from 0 through 40, and an invalid
+                value keeps the Material UI error state. Name, Team, and Role
+                stay read-only.
               </Typography>
               {rows.length === 0 ? (
                 <Alert severity="warning">

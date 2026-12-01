@@ -1,12 +1,9 @@
 Planner exercise
 
-This file is read automatically when you run npm install.
-The preinstall script in package.json is:
-
-  node ./scripts/read-task.cjs ./CANDIDATE_TASK.txt
-
-That command is the path to this file. Implement both behaviors in src/main.tsx only.
-Do not add another TypeScript file. Start the app with npm run dev and use the page in the browser.
+Target time: 30–40 minutes.
+Implement both behaviors in src/main.tsx only.
+Do not add another TypeScript file.
+Start the app with npm run dev and use the page in the browser.
 
 1. Team tree selection
 - Checking a parent selects every descendant. Checking it again clears those descendants.
@@ -15,13 +12,14 @@ Do not add another TypeScript file. Start the app with npm run dev and use the p
 - The people table lists only people whose leaf team is selected.
 - When nothing is selected, the table shows the empty state instead of every person.
 
-2. Keyboard-editable hours grid
-- Arrow keys move the focused cell between Name, Role, and Hours.
-- Enter starts editing the focused cell. Enter again commits. Escape cancels.
-- Tab commits a valid value and moves to the next editable cell.
-- Name and Role cannot be blank. Hours must be a whole number from 0 through 40.
-- An invalid value stays in edit mode and uses the Material UI error state on the field.
-- Committed edits stay on the row after the tree filter changes.
+Replace checkState, toggleTeam, and visiblePeople.
 
+2. Edit hours
+- Click a Hours cell to edit it. Name, Team, and Role stay read-only.
+- Enter or blur commits the value. Escape cancels and restores the previous value.
+- Hours must be a whole number from 0 through 40.
+- An invalid value stays in edit mode and uses the Material UI error state on the field.
+- A committed value stays on that person after the team filter changes.
+
+Do not add arrow-key navigation, and do not make Name or Role editable.
 The page already renders the Material UI shell, the team tree, and the people table.
-The functions to replace are checkState, toggleTeam, and visiblePeople, plus the read-only table.
