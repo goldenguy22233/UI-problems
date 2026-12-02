@@ -4,8 +4,8 @@
   "editor.tabSize": 2,
   "editor.insertSpaces": true,
   "editor.formatOnSave": true,
-  "editor.wordWrap": "off",
-  "files.exclude": {
-    "scripts": true
-  }
+  "editor.wordWrap": "off"
+  // "files.exclude": {
+  //   "scripts": true
+  // }
 }
